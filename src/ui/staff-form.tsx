@@ -32,7 +32,7 @@ export function Input({ size = "md", className, ...props }: InputProps) {
   return <BaseInput className={controlClass(size, className)} {...props} />
 }
 
-/** An input with fixed text before or after it: "$", "+54", "Mbps". */
+/** An input with fixed text before or after it: "$", "kg", "Mbps". */
 export function AffixInput({ prefix, suffix, size = "md", className, ...props }: Omit<InputProps, "prefix"> & { prefix?: React.ReactNode; suffix?: React.ReactNode }) {
   return (
     <div className={cx(control, width(className), heights[size], "flex items-center gap-1.5 focus-within:border-focus focus-within:ring-2 focus-within:ring-focus-ring has-[[aria-invalid=true]]:border-danger-dot", className)}>
